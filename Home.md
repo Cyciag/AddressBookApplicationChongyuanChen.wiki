@@ -8,7 +8,8 @@ There are javadoc comments included in the code.I couldn't figure out how to get
 
 Section C: Screenshot(13) under code section
 
-Section D: Screenshots(17-21) under code section
+Section D: Screenshots(17-21) under code section, test files also included
 
 Section F: Youtube Demonstration
+The demonstration only DEMONSTRATES the code, for better explanation look for comments in the code.
 http://youtu.be/PjbX4UpNSxg?hd=1
