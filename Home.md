@@ -9,6 +9,7 @@ There are javadoc comments included in the code.I couldn't figure out how to get
 Section C: Screenshot(13) under code section
 
 Section D: Screenshots(17-21) under code section, test files also included
+17 = D1, 18 = D2, 19 = D3, 20 = D4 
 
 Section F: Youtube Demonstration
 The demonstration only DEMONSTRATES the code, for better explanation look for comments in the code.
