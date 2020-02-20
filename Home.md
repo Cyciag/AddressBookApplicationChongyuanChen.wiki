@@ -6,7 +6,7 @@ A2) The addressBookApplication class is the main class of the program that promp
 Section B:
 I couldn't figure out how to get the Javadoc URLs so I included them in the zip folder together with the code. The javadoc URLs for the menu class was also not being properly generated but I don't know why.
 
-Section C:
+Section C:![](file:///C:/Users/Cyciag/Pictures/Screenshots/Screenshot%20(13).png)
 
 Section F: Youtube Demonstration
 http://youtu.be/PjbX4UpNSxg?hd=1
